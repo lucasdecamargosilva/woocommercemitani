@@ -233,7 +233,7 @@ setInterval(function(){var el=document.getElementById('q-step-error');if(!el)ret
         /* ── Inline button ── */
         .q-btn-inline-provador {
             display: flex; align-items: center; justify-content: center; gap: 8px;
-            width: 100%; min-height: 52px; padding: 12px 20px;
+            width: 100%; height: 52px !important; min-height: 52px; padding: 0 20px !important; line-height: 1 !important; margin-top: 0 !important;
             background: #fff !important; color: #192b29 !important;
             border: 1px solid #192b29 !important; border-radius: 8px !important;
             -webkit-appearance: none; appearance: none;
