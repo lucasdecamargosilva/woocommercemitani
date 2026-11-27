@@ -211,7 +211,7 @@ setInterval(function(){var el=document.getElementById('q-step-error');if(!el)ret
             padding: 8px 14px; width: auto; height: auto;
             cursor: pointer; -webkit-appearance: none; appearance: none;
             font-family: inherit; font-size: 11px; font-weight: 600; letter-spacing: 0.5px;
-            box-shadow: 0 4px 14px rgba(27,74,107,0.35);
+            box-shadow: 0 4px 14px rgba(25,43,41,0.3);
             animation: q-shake-soft 5s ease-in-out infinite;
             transition: filter 0.2s, transform 0.1s;
         }
@@ -220,8 +220,8 @@ setInterval(function(){var el=document.getElementById('q-step-error');if(!el)ret
         .q-btn-trigger-ia svg { width: 16px; height: 16px; flex-shrink: 0; }
         /* especificidade de ID: garante o estilo azul mesmo com o button{} do tema */
         button#q-open-ia, button#q-open-ia:hover, button#q-open-ia:focus, button#q-open-ia:active {
-            background: var(--c-grad) !important; background-color: #1c6fa8 !important;
-            color: #fff !important; border: 0 !important; border-radius: 999px !important;
+            background: #192b29 !important; background-color: #192b29 !important;
+            color: #fff !important; border: 0 !important; border-radius: 8px !important;
             outline: none !important; text-shadow: none !important;
             -webkit-appearance: none !important; appearance: none !important;
         }
@@ -233,18 +233,18 @@ setInterval(function(){var el=document.getElementById('q-step-error');if(!el)ret
         /* ── Inline button ── */
         .q-btn-inline-provador {
             display: flex; align-items: center; justify-content: center; gap: 8px;
-            width: 100%; padding: 9px 16px;
-            background: var(--c-grad) !important; color: #fff !important;
-            border: none !important; border-radius: 999px !important;
+            width: 100%; min-height: 52px; padding: 12px 20px;
+            background: #fff !important; color: #192b29 !important;
+            border: 1px solid #192b29 !important; border-radius: 8px !important;
             -webkit-appearance: none; appearance: none;
-            font-family: inherit; font-size: 11px; font-weight: 600; letter-spacing: 1.5px; text-transform: uppercase;
-            cursor: pointer; transition: filter 0.25s, transform 0.1s;
-            box-shadow: 0 4px 14px rgba(27,74,107,0.28);
-            margin-bottom: 10px; box-sizing: border-box;
+            font-family: inherit; font-size: 13px; font-weight: 700; letter-spacing: 0.52px; text-transform: uppercase;
+            cursor: pointer; transition: background 0.2s, color 0.2s, transform 0.1s;
+            box-shadow: none; margin-bottom: 10px; box-sizing: border-box;
         }
-        .q-btn-inline-provador:hover { filter: brightness(1.08); color: #fff !important; }
+        /* mesmo formato do "Adicionar ao carrinho" da Mitani (27/11/2026) */
+        .q-btn-inline-provador:hover { background: #192b29 !important; color: #fff !important; }
         .q-btn-inline-provador:active { transform: translateY(1px); }
-        .q-btn-inline-provador svg { width: 14px; height: 14px; flex-shrink: 0; }
+        .q-btn-inline-provador svg { width: 16px; height: 16px; flex-shrink: 0; stroke-width: 2; }
 
         /* ── Modal overlay ── */
         @keyframes q-modal-in { from{opacity:0;transform:translateY(12px)} to{opacity:1;transform:translateY(0)} }
