@@ -226,7 +226,8 @@ setInterval(function(){var el=document.getElementById('q-step-error');if(!el)ret
         button#q-open-ia::before, button#q-open-ia::after { display: none !important; content: none !important; }
         /* Tema da Mitani (CSS mitani-v2) força o selo para baixo; seletor mais forte devolve o selo ao canto superior direito (21/10/2026) */
         html body #q-open-ia.q-btn-trigger-ia { top: 14px !important; bottom: auto !important; right: 14px !important; left: auto !important; }
-        @media (min-width: 768px) { .q-btn-trigger-ia { width: 78px; height: 78px; top: 18px; right: 18px; } }
+        html body button#q-open-ia { width: 65px !important; height: 65px !important; min-width: 0 !important; max-width: none !important; }
+        @media (min-width: 768px) { html body button#q-open-ia { width: 78px !important; height: 78px !important; } }
 
         /* ── Inline button ── */
         .q-btn-inline-provador {
