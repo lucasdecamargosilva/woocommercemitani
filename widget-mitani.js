@@ -244,6 +244,8 @@ setInterval(function(){var el=document.getElementById('q-step-error');if(!el)ret
         /* mesmo formato do "Adicionar ao carrinho" da Mitani (27/11/2026) */
         .q-btn-inline-provador:hover { background: #192b29 !important; color: #fff !important; }
         .q-btn-inline-provador:active { transform: translateY(1px); }
+        /* form.cart da Mitani tem gap 16px + margin-top 8px no comprar: aproxima para ~10px (27/11/2026) */
+        form.cart .q-btn-inline-provador { margin-bottom: -14px !important; }
         .q-btn-inline-provador svg { width: 16px; height: 16px; flex-shrink: 0; stroke-width: 2; }
 
         /* ── Modal overlay ── */
