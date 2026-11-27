@@ -742,16 +742,12 @@ setInterval(function(){var el=document.getElementById('q-step-error');if(!el)ret
 
                     <!-- PIX -->
                     <div id="q-step-pix">
-                        <h2>Prova Extra</h2>
-                        <p class="q-pix-subtitle">Limite de provas de hoje atingido.<br>Pague R$1 via PIX para mais uma:</p>
-                        <p style="font-size: 11px; color: var(--c-muted); margin: 8px 0 0; line-height: 1.5; text-align: center;">&#8505;&#65039; Cobran&#231;a feita pela Provou Levou, n&#227;o pela loja</p>
-                        <div class="q-pix-qr"><img id="q-pix-qr-img" alt="QR Code PIX"></div>
-                        <div class="q-pix-copiacola">
-                            <input type="text" id="q-pix-code" readonly placeholder="C&#243;digo PIX...">
-                            <button id="q-pix-copy-btn">Copiar</button>
+                        <h2>Limite de hoje atingido</h2>
+                        <p class="q-pix-subtitle" style="text-align:center;">Voc&ecirc; j&aacute; usou suas provas de hoje.<br>Volte amanh&atilde; para experimentar mais &oacute;culos! &#128522;</p>
+                        <div style="display:none !important" aria-hidden="true">
+                            <img id="q-pix-qr-img" alt=""><input type="text" id="q-pix-code" readonly>
+                            <button id="q-pix-copy-btn"></button><div id="q-pix-status-msg"></div><p id="q-pix-cancel"></p>
                         </div>
-                        <div id="q-pix-status-msg" class="q-pix-status q-pix-waiting">Aguardando pagamento...</div>
-                        <p class="q-pix-cancel" id="q-pix-cancel">Cancelar</p>
                     </div>
 
                     <!-- Loading -->
@@ -1396,7 +1392,7 @@ setInterval(function(){var el=document.getElementById('q-step-error');if(!el)ret
                     const _txt = restantes + (restantes === 1 ? ' prova restante hoje' : ' provas restantes hoje');
                     _els.forEach(el => { el.textContent = _txt; el.classList.remove('is-warn'); });
                 } else {
-                    _els.forEach(el => { el.textContent = 'Limite de provas de hoje atingido — pague R$1 via PIX para mais uma.'; el.classList.add('is-warn'); });
+                    _els.forEach(el => { el.textContent = 'Limite de provas de hoje atingido. Volte amanhã para provar mais!'; el.classList.add('is-warn'); });
                 }
             } catch(_) { _els.forEach(el => { el.textContent = ''; el.classList.remove('is-warn'); }); }
         }
@@ -1617,7 +1613,7 @@ setInterval(function(){var el=document.getElementById('q-step-error');if(!el)ret
                         body: JSON.stringify({ email: 'cliente@provoulevou.com.br', phone, loja: 'mitani', origin: location.origin })
                     });
                     pix = await resp.json();
-                    if (!pix.payment_id || !pix.qr_code) throw new Error('PIX inválido');
+                    if (!pix.payment_id || !pix.qr_code) throw new Error('invalido');
                     _pixSavePending(phone, pix.payment_id, pix.qr_code, pix.qr_code_base64);
                 }
 
