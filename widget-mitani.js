@@ -744,6 +744,7 @@ setInterval(function(){var el=document.getElementById('q-step-error');if(!el)ret
                     <div id="q-step-pix">
                         <h2>Limite de hoje atingido</h2>
                         <p class="q-pix-subtitle" style="text-align:center;">Voc&ecirc; j&aacute; usou suas provas de hoje.<br>Volte amanh&atilde; para experimentar mais &oacute;culos! &#128522;</p>
+                        <div style="text-align:center"><a href="https://wa.me/5511953247352?text=Atingi%20meu%20limite%20de%20provas%20e%20quero%20comprar!" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;justify-content:center;gap:8px;margin:18px auto 0;padding:13px 22px;background:#25D366;color:#fff;border-radius:10px;font-weight:700;font-size:14px;text-decoration:none;letter-spacing:.3px">Comprar pelo WhatsApp</a></div>
                         <div style="display:none !important" aria-hidden="true">
                             <img id="q-pix-qr-img" alt=""><input type="text" id="q-pix-code" readonly>
                             <button id="q-pix-copy-btn"></button><div id="q-pix-status-msg"></div><p id="q-pix-cancel"></p>
@@ -1392,7 +1393,7 @@ setInterval(function(){var el=document.getElementById('q-step-error');if(!el)ret
                     const _txt = restantes + (restantes === 1 ? ' prova restante hoje' : ' provas restantes hoje');
                     _els.forEach(el => { el.textContent = _txt; el.classList.remove('is-warn'); });
                 } else {
-                    _els.forEach(el => { el.textContent = 'Limite de provas de hoje atingido. Volte amanhã para provar mais!'; el.classList.add('is-warn'); });
+                    _els.forEach(el => { el.innerHTML = 'Limite de provas de hoje atingido. Volte amanhã para provar mais! <a href="https://wa.me/5511953247352?text=Atingi%20meu%20limite%20de%20provas%20e%20quero%20comprar!" target="_blank" rel="noopener" style="color:#16a34a;font-weight:700;text-decoration:underline;white-space:nowrap">Comprar pelo WhatsApp</a>'; el.classList.add('is-warn'); });
                 }
             } catch(_) { _els.forEach(el => { el.textContent = ''; el.classList.remove('is-warn'); }); }
         }
@@ -1595,7 +1596,7 @@ setInterval(function(){var el=document.getElementById('q-step-error');if(!el)ret
                 var _ph = document.getElementById('q-step-photo'); if (_ph) _ph.style.display = 'none';
                 var _lb = document.getElementById('q-loading-box'); if (_lb) _lb.style.display = 'none';
                 var _pix = document.getElementById('q-step-pix');
-                if (_pix) { _pix.style.display = 'block'; _pix.innerHTML = '<h2>Limite de hoje atingido</h2><p class="q-pix-subtitle" style="text-align:center;">Voc&ecirc; j&aacute; usou suas provas de hoje.<br>Volte amanh&atilde; para experimentar mais &oacute;culos! &#128522;</p>'; }
+                if (_pix) { _pix.style.display = 'block'; _pix.innerHTML = '<h2>Limite de hoje atingido</h2><p class="q-pix-subtitle" style="text-align:center;">Voc&ecirc; j&aacute; usou suas provas de hoje.<br>Volte amanh&atilde; para experimentar mais &oacute;culos! &#128522;</p><div style="text-align:center"><a href=\"https://wa.me/5511953247352?text=Atingi%20meu%20limite%20de%20provas%20e%20quero%20comprar!\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-flex;align-items:center;justify-content:center;gap:8px;margin:18px auto 0;padding:13px 22px;background:#25D366;color:#fff;border-radius:10px;font-weight:700;font-size:14px;text-decoration:none;letter-spacing:.3px\">Comprar pelo WhatsApp</a></div>'; }
             } catch (e) {}
             return;
             showPixScreen();
